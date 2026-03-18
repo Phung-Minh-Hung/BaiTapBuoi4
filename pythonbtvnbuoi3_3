@@ -1,0 +1,21 @@
+# 7. Viết một lambda function tính bình phương của một số.
+# 8. Sử dụng map với lambda để nhân đôi tất cả các phần tử trong danh sách [1, 2, 3, 4, 5].
+# 9. Sử dụng filter với lambda để lấy tất cả số chia hết cho 3 trong danh sách [1, 2, 3, 4, 5, 6, 7, 8, 9].
+# 10. Sử dụng reduce với lambda để tính tổng tất cả phần tử trong danh sách [1, 2, 3, 4, 5].
+#7
+BP = lambda x: x**2
+print(BP(5))
+#8
+DD = [1, 2, 3, 4, 5]
+Nhan = list(map(lambda y: y*2, DD))
+print(Nhan)
+#9
+KDD = [1,2,3,4,5,6,7,8,9]
+Kiem = list(filter(lambda z: z % 3 == 0,KDD))
+last = [z for z in KDD if z % 3 != 0]
+print(Kiem)
+#10
+from functools import reduce
+numbers = [1,2,3,4,5]
+tong = reduce(lambda a, b: a + b, numbers)
+print(f"Tổng của danh sách là: {tong}")
